@@ -1,0 +1,72 @@
+[
+    {
+        "id": 8400222,
+        "name": "Duplicate ID Test",
+        "email": "user5028@mail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8400213,
+        "name": "c_p_d",
+        "email": "user5674@mail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8400199,
+        "name": "Duplicate ID Test",
+        "email": "user4407@mail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8400198,
+        "name": "dgsavdasd",
+        "email": "user5733@mail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8400197,
+        "name": "Pankaj G",
+        "email": "user4235@mail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8400196,
+        "name": "c_p_d",
+        "email": "user8148@mail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8400191,
+        "name": "dgsavdasd",
+        "email": "user6810@mail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8400190,
+        "name": "Pankaj G",
+        "email": "user3580@mail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8400188,
+        "name": "Pankaj G",
+        "email": "user8156@mail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8400187,
+        "name": "c_p_d",
+        "email": "user1038@mail.com",
+        "gender": "male",
+        "status": "active"
+    }
+]
